@@ -1,33 +1,23 @@
+import Hero from "../components/Hero";
+import FLSmidth from "../assets/FLSmidth.png";
+
 const Home = () => {
   return (
     <div className="bg-white">
-      {/* Hero Section */}
-      <div className="relative bg-gray-900 text-white overflow-hidden">
-        <div className="absolute inset-0">
-          <img
-            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Manufacturing Factory"
-            className="w-full h-full object-cover opacity-30"
-          />
-        </div>
-        <div className="relative max-w-7xl mx-auto py-24 px-4 sm:py-32 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
-            Excellence in Manufacturing
-          </h1>
-          <p className="mt-6 text-xl max-w-3xl">
-            delivering high-quality industrial solutions for a sustainable
-            future.
-          </p>
-          <div className="mt-10">
-            <a
-              href="/contact"
-              className="inline-block bg-blue-600 border border-transparent py-3 px-8 rounded-md font-medium text-white hover:bg-blue-700"
-            >
-              Get in Touch
-            </a>
+      <section className="w-full bg-stone-500 py-2">
+        <div className="max-w-7xl mx-auto px-4 flex items-center justify-between">
+          <h2 className="text-sm md:text-lg font-bold text-gray-50 tracking-wide">
+            The Fastest Growing Cement Company in Bangladesh.
+          </h2>
+          <div className="flex items-center space-x-2">
+            <p className="text-xs md:text-sm text-gray-300">Technology Partner</p>
+            <img src={FLSmidth} alt="FLSmidth Logo" className="h-6 md:h-8" />
           </div>
         </div>
-      </div>
+      </section>
+
+      {/* Hero Slider */}
+      <Hero />
 
       {/* Features Section */}
       <div className="py-16 bg-gray-50">
