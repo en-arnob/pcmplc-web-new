@@ -1,4 +1,5 @@
 import Hero from "../components/Hero";
+import QuickNav from "../components/QuickNav";
 import FLSmidth from "../assets/FLSmidth.png";
 
 const Home = () => {
@@ -10,7 +11,9 @@ const Home = () => {
             The Fastest Growing Cement Company in Bangladesh.
           </h2>
           <div className="flex items-center space-x-2">
-            <p className="text-xs md:text-sm text-gray-300">Technology Partner</p>
+            <p className="text-xs md:text-sm text-gray-300">
+              Technology Partner
+            </p>
             <img src={FLSmidth} alt="FLSmidth Logo" className="h-6 md:h-8" />
           </div>
         </div>
@@ -18,6 +21,9 @@ const Home = () => {
 
       {/* Hero Slider */}
       <Hero />
+
+      {/* Quick Navigation */}
+      <QuickNav />
 
       {/* Features Section */}
       <div className="py-16 bg-gray-50">
