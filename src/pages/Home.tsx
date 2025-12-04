@@ -1,10 +1,16 @@
 import Hero from "../components/Hero";
 import QuickNav from "../components/QuickNav";
 import FLSmidth from "../assets/FLSmidth.png";
+import CalloutHero from "../components/CalloutHero";
+import ProductsCall from "../components/ProductsCall";
+import Snapshot from "../components/Snapshot";
+import MegaProjectsGallery from "../components/MegaProjects";
+import QualityProcess from "../components/QualityProcess";
+import CompanyMilestone from "../components/CompanyMilestone";
 
 const Home = () => {
   return (
-    <div className="bg-white">
+    <div className="">
       <section className="w-full bg-stone-500 py-2">
         <div className="max-w-7xl mx-auto px-4 flex items-center justify-between">
           <h2 className="text-sm md:text-lg font-bold text-gray-50 tracking-wide">
@@ -24,6 +30,18 @@ const Home = () => {
 
       {/* Quick Navigation */}
       <QuickNav />
+
+      {/* Callout Hero */}
+      <CalloutHero />
+
+      {/* Products Call */}
+      <ProductsCall />
+
+      {/* Snapshot */}
+      <Snapshot />
+      <MegaProjectsGallery />
+      <QualityProcess />
+      <CompanyMilestone />
 
       {/* Features Section */}
       <div className="py-16 bg-gray-50">

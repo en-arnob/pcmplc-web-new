@@ -7,6 +7,7 @@ import {
   FaCalculator,
   FaMapMarkerAlt,
 } from "react-icons/fa";
+import { motion } from "framer-motion";
 
 interface NavItem {
   title: string;
@@ -70,16 +71,29 @@ const QuickNav = () => {
   ];
 
   return (
-    <section className=" bg-white border-b border-gray-100">
+    <section className="bg-white border-b border-gray-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
+        <motion.div
+          className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.6 }}
+        >
           {navItems.map((item, index) => (
             <Link
               key={index}
               to={item.path}
-              className={`group relative flex flex-col items-center justify-center py-6 px-2 bg-white transition-all duration-300 hover:bg-gradient-to-br ${item.hoverGradient} 
-                ${index !== navItems.length - 1 ? "border-r border-gray-200" : ""}`}
+              className={`group relative flex flex-col items-center justify-center py-6 px-2 bg-white transition-all duration-300 hover:bg-gradient-to-br ${
+                item.hoverGradient
+              } 
+                ${
+                  index !== navItems.length - 1
+                    ? "border-r border-gray-200"
+                    : ""
+                }`}
             >
+              {/* Colored Bottom Border */}
               <div
                 className={`absolute bottom-0 left-0 w-full h-1 ${item.borderColorClass} transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left`}
               ></div>
@@ -95,7 +109,7 @@ const QuickNav = () => {
               </h3>
             </Link>
           ))}
-        </div>
+        </motion.div>
       </div>
     </section>
   );
